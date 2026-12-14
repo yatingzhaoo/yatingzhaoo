@@ -4,4 +4,6 @@ I’m working on [Mardo](https://mardoapp.com), a Markdown reader for iPhone and
 
 I build Mardo with React Native, Expo, and TypeScript. I keep refining how long documents feel on a small screen, from the way a wide code block scrolls to how you jump between headings.
 
+I also run a design studio where startups can work with me on product design through a monthly subscription.
+
 [www.yatingzhao.com](https://www.yatingzhao.com)
